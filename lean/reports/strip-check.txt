@@ -1,0 +1,8 @@
+Nets up to reflection and rotation 11 fixed orientations 64
+Legal net masks per column [20, 44, 58, 54, 38, 10]
+State counts for holes 0 through 6 [221, 994, 2570, 4346, 8270, 10614, 11249]
+States 38264 transitions 81275
+Return to empty profile after a positive number of rows divisible by six: impossible.
+Admissible row residues for the empty profile with six gaps [1, 2, 3, 4, 5]
+Checked staircase construction on seven sample heights.
+PASS transitions closed, terminal excluded

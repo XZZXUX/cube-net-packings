@@ -1,0 +1,19 @@
+Verified source hashes and import graph for 55 Lean modules.
+templates/check.py
+  PASS all 52 templates and 146 corner evaluations
+  Additional construction tests passed for all 1444 ordered sizes from 2 to 39.
+templates/generate.py
+  PASS 12 Lean data modules matched all 52 templates.
+strip/check.py
+  PASS transitions closed, terminal excluded
+strip/generate.py
+  PASS 28 generated files match byte for byte
+Appendix code SHA256 8116f97fc90763d7d492ed5885a9d9b787015b54e1562ce3d2bd0e6a79f0c1ca
+169418 345407
+PASS 216 fixed hexominoes, 64 oriented nets, 11 free nets.
+PASS shapes and order agree in both Lean lists, JSON and Appendix A.
+PASS identical menus in all six columns. Largest offset 25.
+Triples by marks [221, 994, 2570, 4346, 8270, 10614, 11249] sum 38264
+Moves by marks [474, 2011, 5239, 9370, 20037, 26837, 17307] sum 81275
+PASS equal reachable sets, 169418 states and 345407 moves with residues.
+PASS all finite cross-checks. Run verify.py --fresh for kernel replay.

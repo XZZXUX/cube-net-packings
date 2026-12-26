@@ -1,0 +1,1039 @@
+CUBE NET CERTIFICATES  |  6-cell tiles use A-Z, a-z, 0-9
+Singleton marks move with their group: NW .    NE ,    SW +    SE *
+Read each pair from left to right; the lower pair is shifted vertically.
+Labels are local to one template. Case matters.
+
+----------------------------------------------------
+Base 7 x 7 | gaps 7 | extend X
+
+7x7        13x7
+ABDDE,,    ABHHIJJKDDE,,
+ABBDEE,    ABBHIIJKKDEE,
+AABDDEE    AABHHIJJKDDEE
+.ABBDFE    .ABBHIIJKKDFE
+CAGGFF,    CALLMMNNGGFF,
+CCCGGFF    CCCLLMMNNGGFF
+..CCGGF    ..CCLLMMNNGGF
+
+NW=ABC... NE=DEFG,,,, N=HIJKLMN
+
+----------------------------------------------------
+Base 13 x 13 | gaps 7 | extend X and Y
+
+13x13            19x13
+BB.DDAAA,KKI,    BB.DDAAAccdbbb,KKI,
+CBBBDDAKKKMI,    CBBBDDAccdddbKKKMI,
+CCCBDEAJKMMII    CCCBDEAecfdgbJKMMII
+FFCCDEAJMMLHI    FFCCDEAecfdgbJMMLHI
+GFFFEEJJMLLHI    GFFFEEeeffggJJMLLHI
+GGGFEPJVLLaHH    GGGFEPelfmgnJVLLaHH
+SSGGEPJVLaaZH    SSGGEPelfmgnJVLaaZH
+USSSPPPVVaZZH    USSSPPPlmmnnnVVaZZH
+UUSQQPVVaaYZZ    UUSQQPlllmmnVVaaYZZ
+TUURQQQNNNYYZ    TUURQQQNNNkkkjjjYYZ
+TTURQNNNWXXYY    TTURQNNNkkkjjjWXXYY
++TRROOOWWWXXY    +TRROOOiiihhhWWWXXY
++TTRR+OOOWWXX    +TTRR+OOOiiihhhWWXX
+
+13x19            19x19
+BB.DDAAA,KKI,    BB.DDAAAccdbbb,KKI,
+CBBBDDAKKKMI,    CBBBDDAccdddbKKKMI,
+CCCBDEAJKMMII    CCCBDEAecfdgbJKMMII
+FFCCDEAJMMLHI    FFCCDEAecfdgbJMMLHI
+GFFFEEJJMLLHI    GFFFEEeeffggJJMLLHI
+GGGFEtJvLLxHH    GGGFEte3f4g1JvLLxHH
+ppGGEtJvLxx0H    ppGGEte3f4g1JvLxx0H
+qpppttvvxxy0H    qppptt334411vvxxy0H
+qqqptsvuxyy00    qqqpts324516vuxyy00
+rrqqtsvuyywz0    rrqqts324516vuyywz0
+orrrssuuywwz0    orrrss225566uuywwz0
+ooorsPuVwwazz    ooorsP2l5m6nuVwwazz
+SSoosPuVwaaZz    SSoosP2l5m6nuVwaaZz
+USSSPPPVVaZZz    USSSPPPlmmnnnVVaZZz
+UUSQQPVVaaYZZ    UUSQQPlllmmnVVaaYZZ
+TUURQQQNNNYYZ    TUURQQQNNNkkkjjjYYZ
+TTURQNNNWXXYY    TTURQNNNkkkjjjWXXYY
++TRROOOWWWXXY    +TRROOOiiihhhWWWXXY
++TTRR+OOOWWXX    +TTRR+OOOiiihhhWWXX
+
+NW=ABCDEFG. NE=HIJKLM,,, SW=NOPQRSTU+++ SE=VWXYZa N=bcdefg S=hijklmn W=opqrst E=uvwxyz0 M=123456
+
+----------------------------------------------------
+Base 11 x 11 | gaps 7 | extend X and Y
+
+11x11          17x11
+.AACCEE,GGG    .AACCEEUUVTTT,GGG
+.ACCEEGGGHH    .ACCEEUUVVVTGGGHH
+AABCDEFHHHI    AABCDEWUXVYTFHHHI
+ABBCDEFHIII    ABBCDEWUXVYTFHIII
+BBJDDFFIIQQ    BBJDDWWXXYYFFIIQQ
+BJJDNFOOQQR    BJJDNWbXcYdFOOQQR
+JJKDNFOQQRR    JJKDNWbXcYdFOQQRR
+JKKKNNOPRRS    JKKKNNbccdddOPRRS
+KKLNNOOPRSS    KKLNNbbbccdOOPRSS
+LLLLMMMPPS*    LLLLMMMZZZaaaPPS*
+L+MMM*PPSS*    L+MMMZZZaaa*PPSS*
+
+11x17          17x17
+.AACCEE,GGG    .AACCEEUUVTTT,GGG
+.ACCEEGGGHH    .ACCEEUUVVVTGGGHH
+AABCDEFHHHI    AABCDEWUXVYTFHHHI
+ABBCDEFHIII    ABBCDEWUXVYTFHIII
+BBfDDFFIImm    BBfDDWWXXYYFFIImm
+BffDiFkmmmn    BffDiWrXsYpFkmmmn
+ffgDiFkmnnn    ffgDiWrXsYpFkmnnn
+fggiikknnoo    fggiirrssppkknnoo
+ggeihkjoool    ggeihrqstpukjoool
+geeihkjolll    geeihrqstpukjolll
+eeJhhjjllQQ    eeJhhqqttuujjllQQ
+eJJhNjOOQQR    eJJhNqbtcudjOOQQR
+JJKhNjOQQRR    JJKhNqbtcudjOQQRR
+JKKKNNOPRRS    JKKKNNbccdddOPRRS
+KKLNNOOPRSS    KKLNNbbbccdOOPRSS
+LLLLMMMPPS*    LLLLMMMZZZaaaPPS*
+L+MMM*PPSS*    L+MMMZZZaaa*PPSS*
+
+NW=ABCDE.. NE=FGHI, SW=JKLMN+ SE=OPQRS*** N=TUVWXY S=Zabcd W=efghi E=jklmno M=pqrstu
+
+----------------------------------------------------
+Base 8 x 7 | gaps 8 | extend X and Y
+
+8x7         14x7
+A.,BBB,,    A.IIIJJJ,BBB,,
+AAAACBBB    AAAAIIIJJJCBBB
+DACCCCF,    DAKKKLLLCCCCF,
+DDDDCGF,    DDDDKKKLLLCGF,
+DEHHGGFF    DEMMNNOOHHGGFF
+EEEHHGGF    EEEMMNNOOHHGGF
+++EEHHGF    ++EEMMNNOOHHGF
+
+8x13        14x13
+A.,BBB,,    A.IIIJJJ,BBB,,
+AAAACBBB    AAAAIIIJJJCBBB
+PACCCCV,    PAXXXcccCCCCV,
+PPPPCTV,    PPPPXXXcccCTV,
+PQTTTTVV    PQYYYbbbTTTTVV
+QQQQTUWV    QQQQYYYbbbTUWV
+QRUUUUWV    QRZZZaaaUUUUWV
+RRRRSUWW    RRRRZZZaaaSUWW
+DRSSSSFW    DRKKKLLLSSSSFW
+DDDDSGFW    DDDDKKKLLLSGFW
+DEHHGGFF    DEMMNNOOHHGGFF
+EEEHHGGF    EEEMMNNOOHHGGF
+++EEHHGF    ++EEMMNNOOHHGF
+
+NW=A. NE=BC,,,,, SW=DE++ SE=FGH N=IJ S=KLMNO W=PQR E=STUVW M=XYZabc
+
+----------------------------------------------------
+Base 10 x 8 | gaps 8 | extend X and Y
+
+10x8          16x8
+.A..BBDDEF    .A..BBNNOOMMDDEF
+.ABBBDDEEF    .ABBBNNOOMMDDEEF
+AABCDDEEFF    AABCNNOOMMDDEEFF
+AGCCCCJEFK    AGCCCCQQQPPPJEFK
+AGCHJJJJFK    AGCHQQQPPPJJJJFK
+GGHHIIJLKK    GGHHIISSTTRRJLKK
+GHHIILLLK*    GHHIISSTTRRLLLK*
+GHIILL**K*    GHIISSTTRRLL**K*
+
+10x14         16x14
+.A..BBDDEF    .A..BBNNOOMMDDEF
+.ABBBDDEEF    .ABBBNNOOMMDDEEF
+AABCDDEEFF    AABCNNOOMMDDEEFF
+AVCCCCZEFd    AVCCCCgggfffZEFd
+AVCXZZZZFd    AVCXgggfffZZZZFd
+VVXXXXZadd    VVXXXXhhhiiiZadd
+VUXYaaaadc    VUXYhhhiiiaaaadc
+VUYYYYabdc    VUYYYYeeejjjabdc
+UUWYbbbbcc    UUWYeeejjjbbbbcc
+UGWWWWJbcK    UGWWWWQQQPPPJbcK
+UGWHJJJJcK    UGWHQQQPPPJJJJcK
+GGHHIIJLKK    GGHHIISSTTRRJLKK
+GHHIILLLK*    GHHIISSTTRRLLLK*
+GHIILL**K*    GHIISSTTRRLL**K*
+
+NW=ABC.... NE=DEF SW=GHI SE=JKL**** N=MNO S=PQRST W=UVWXY E=Zabcd M=efghij
+
+----------------------------------------------------
+Base 11 x 10 | gaps 8 | extend X and Y
+
+11x10          17x10
+A.CCC,FFF,,    A.CCCRRRSSS,FFF,,
+AAAACCCGFFF    AAAACCCRRRSSSGFFF
+ABBDDEEGGGH    ABBDDEEUUVTTTGGGH
+.BDDEEGGHHH    .BDDEEUUVVVTGGHHH
+BBIDLENHHOO    BBIDLEWUXVYTNHHOO
+BIIDLENOOOQ    BIIDLEWUXVYTNOOOQ
+IIJJLNNOPPQ    IIJJLWWWXXYNNOPPQ
+IJJLLLNNPQQ    IJJLLLWXXYYYNNPQQ
+JJKKKMMMPQ*    JJKKKMMMaaaZZZPQ*
+KKKMMM*PPQ*    KKKMMMaaaZZZ*PPQ*
+
+11x16          17x16
+A.CCC,FFF,,    A.CCCRRRSSS,FFF,,
+AAAACCCGFFF    AAAACCCRRRSSSGFFF
+ABBDDEEGGGH    ABBDDEEUUVTTTGGGH
+.BDDEEGGHHH    .BDDEEUUVVVTGGHHH
+BBcDfEhHHjj    BBcDfEoUpVmThHHjj
+BccDfEhjjjk    BccDfEoUpVmThjjjk
+ccdffhhjkkk    ccdffooppmmhhjkkk
+cddfehgkkll    cddfeonpqmrhgkkll
+ddbfehgllli    ddbfeonpqmrhgllli
+dbbeeggliii    dbbeennqqrrggliii
+bbIeLgNiiOO    bbIeLnWqXrYgNiiOO
+bIIeLgNOOOQ    bIIeLnWqXrYgNOOOQ
+IIJJLNNOPPQ    IIJJLWWWXXYNNOPPQ
+IJJLLLNNPQQ    IJJLLLWXXYYYNNPQQ
+JJKKKMMMPQ*    JJKKKMMMaaaZZZPQ*
+KKKMMM*PPQ*    KKKMMMaaaZZZ*PPQ*
+
+NW=ABCDE.. NE=FGH,,, SW=IJKLM SE=NOPQ*** N=RSTUV S=WXYZa W=bcdef E=ghijkl M=mnopqr
+
+----------------------------------------------------
+Base 2 x 2 | gaps 4 | extend X
+
+2x2   8x2
+,,    AAABBB,,
+..    ..AAABBB
+
+NW=.. NE=,, N=AB
+
+----------------------------------------------------
+Base 2 x 3 | gaps 6 | extend X
+
+2x3   8x3
+,,    AABBCC,,
+.,    .AABBCC,
+..    ..AABBCC
+
+NW=... NE=,,, N=ABC
+
+----------------------------------------------------
+Base 2 x 4 | gaps 8 | extend X
+
+2x4   8x4
+,,    ABBCDD,,
+,,    AABCCD,,
+.,    .ABBCDD,
+.,    .AABCCD,
+
+NW=.. NE=,,,,,, N=ABCD
+
+----------------------------------------------------
+Base 2 x 5 | gaps 10 | extend X
+
+2x5   8x5
+,,    AABBCC,,
+.,    .AABBCC,
+..    ..AABBCC
+,,    DDDEEE,,
+..    ..DDDEEE
+
+NW=..... NE=,,,,, N=ABCDE
+
+----------------------------------------------------
+Base 2 x 6 | gaps 12 | extend X
+
+2x6   8x6
+,,    ABBCDD,,
+,,    AABCCD,,
+.,    .ABBCDD,
+.,    .AABCCD,
+,,    EEEFFF,,
+..    ..EEEFFF
+
+NW=.... NE=,,,,,,,, N=ABCDEF
+
+----------------------------------------------------
+Base 3 x 2 | gaps 6 | extend X
+
+3x2    9x2
+,,,    AAABBB,,,
+..,    ..AAABBB,
+
+NW=.. NE=,,,, N=AB
+
+----------------------------------------------------
+Base 3 x 3 | gaps 9 | extend X
+
+3x3    9x3
+,,,    AABBCC,,,
+.,,    .AABBCC,,
+..,    ..AABBCC,
+
+NW=... NE=,,,,,, N=ABC
+
+----------------------------------------------------
+Base 3 x 4 | gaps 6 | extend X
+
+3x4    9x4
+A,,    BCCDEEA,,
+AAA    BBCDDEAAA
+.A,    .BCCDEEA,
+.A,    .BBCDDEA,
+
+NW=.. NE=A,,,, N=BCDE
+
+----------------------------------------------------
+Base 3 x 5 | gaps 9 | extend X
+
+3x5    9x5
+A,,    ACCDDBB,,
+AA,    AACCDDBB,
+.AA    .AACCDDBB
+.A,    .AFFFEEE,
+,,,    FFFEEE,,,
+
+NW=A.. NE=,,,,,,, N=BCDEF
+
+----------------------------------------------------
+Base 3 x 6 | gaps 12 | extend X
+
+3x6    9x6
+A,,    BCCDEEA,,
+AAA    BBCDDEAAA
+.A,    .BCCDEEA,
+.A,    .BBCDDEA,
+,,,    FFFGGG,,,
+..,    ..FFFGGG,
+
+NW=.... NE=A,,,,,,,, N=BCDEFG
+
+----------------------------------------------------
+Base 4 x 2 | gaps 8 | extend X
+
+4x2     10x2
+.,,,    .AAABBB,,,
+...,    ...AAABBB,
+
+NW=.... NE=,,,, N=AB
+
+----------------------------------------------------
+Base 4 x 3 | gaps 12 | extend X
+
+4x3     10x3
+.,,,    .AABBCC,,,
+..,,    ..AABBCC,,
+...,    ...AABBCC,
+
+NW=...... NE=,,,,,, N=ABC
+
+----------------------------------------------------
+Base 4 x 4 | gaps 10 | extend X
+
+4x4     10x4
+.A,,    .BCCDEEA,,
+.AAA    .BBCDDEAAA
+..A,    ..BCCDEEA,
+..A,    ..BBCDDEA,
+
+NW=...... NE=A,,,, N=BCDE
+
+----------------------------------------------------
+Base 4 x 5 | gaps 8 | extend X
+
+4x5     10x5
+AA,,    AADDEECC,,
+BAA,    BAADDEECC,
+BBAA    BBAADDEECC
+.B,,    .BGGGFFF,,
+.BB.    .BB.GGGFFF
+
+NW=AB... NE=,,,,, N=CDEFG
+
+----------------------------------------------------
+Base 4 x 6 | gaps 12 | extend X
+
+4x6     10x6
+AB,,    ACDDEFFB,,
+ABBB    ACCDEEFBBB
+AAB,    AACDDEFFB,
+.AB,    .ACCDEEFB,
+.A,,    .AHHHGGG,,
+....    ....HHHGGG
+
+NW=A...... NE=B,,,,,, N=CDEFGH
+
+----------------------------------------------------
+Base 5 x 2 | gaps 10 | extend X
+
+5x2      11x2
+.,,,,    .AAABBB,,,,
+...,,    ...AAABBB,,
+
+NW=.... NE=,,,,,, N=AB
+
+----------------------------------------------------
+Base 5 x 3 | gaps 9 | extend X
+
+5x3      11x3
+.AA,,    .BBCCDDAA,,
+..AAA    ..BBCCDDAAA
+...A,    ...BBCCDDA,
+
+NW=...... NE=A,,, N=BCD
+
+----------------------------------------------------
+Base 5 x 4 | gaps 8 | extend X
+
+5x4      11x4
+.ABB,    .CDDEFFABB,
+.AAB,    .CCDEEFAAB,
+..ABB    ..CDDEFFABB
+..AAB    ..CCDEEFAAB
+
+NW=...... NE=AB,, N=CDEF
+
+----------------------------------------------------
+Base 5 x 5 | gaps 7 | extend X
+
+5x5      11x5
+ACC,,    ADDEEFFCC,,
+AACCC    AADDEEFFCCC
+.AAC,    .AADDEEFFC,
+.ABBB    .ABBBGGGHHH
+BBB,,    BBBGGGHHH,,
+
+NW=AB.. NE=C,,,,, N=DEFGH
+
+----------------------------------------------------
+Base 5 x 6 | gaps 12 | extend X
+
+5x6      11x6
+AB,,C    ADEEFGGB,,C
+ABBBC    ADDEFFGBBBC
+AABCC    AADEEFGGBCC
+.ABC,    .ADDEFFGBC,
+.A,C,    .AIIIHHH,C,
+....,    ....IIIHHH,
+
+NW=A...... NE=BC,,,,,, N=DEFGHI
+
+----------------------------------------------------
+Base 6 x 2 | gaps 12 | extend X
+
+6x2       12x2
+..,,,,    ..AAABBB,,,,
+....,,    ....AAABBB,,
+
+NW=...... NE=,,,,,, N=AB
+
+----------------------------------------------------
+Base 6 x 3 | gaps 6 | extend X
+
+6x3       12x3
+A.BB,,    A.CCDDEEBB,,
+AAABBB    AAACCDDEEBBB
+..AAB,    ..AACCDDEEB,
+
+NW=A... NE=B,,, N=CDE
+
+----------------------------------------------------
+Base 6 x 4 | gaps 6 | extend X
+
+6x4       12x4
+A.BCC,    A.DEEFGGBCC,
+AABBC,    AADDEFFGBBC,
+.AABCC    .AADEEFGGBCC
+.A.BBC    .A.DDEFFGBBC
+
+NW=A.... NE=BC,, N=DEFG
+
+----------------------------------------------------
+Base 6 x 5 | gaps 6 | extend X
+
+6x5       12x5
+AACC,,    AAEEFFGGCC,,
+BAACCC    BAAEEFFGGCCC
+BBAACD    BBAAEEFFGGCD
+.BDDDD    .BHHHIIIDDDD
+.BB.D,    .BB.HHHIIID,
+
+NW=AB... NE=CD,,, N=EFGHI
+
+----------------------------------------------------
+Base 6 x 6 | gaps 12 | extend X
+
+6x6       12x6
+A.C,,D    A.EFFGHHC,,D
+AACCCD    AAEEFGGHCCCD
+BAACDD    BAAEFFGHHCDD
+BBACD,    BBAEEFGGHCD,
+.B,,D,    .BIIIJJJ,,D,
+.BB.,,    .BB.IIIJJJ,,
+
+NW=AB.... NE=CD,,,,,,,, N=EFGHIJ
+
+----------------------------------------------------
+Base 7 x 2 | gaps 8 | extend X
+
+7x2        13x2
+..AAA,,    ..BBBCCCAAA,,
+....AAA    ....BBBCCCAAA
+
+NW=...... NE=A,, N=BC
+
+----------------------------------------------------
+Base 7 x 3 | gaps 9 | extend X
+
+7x3        13x3
+A.BB,,,    A.CCDDEEBB,,,
+AAABBB,    AAACCDDEEBBB,
+..AAB,,    ..AACCDDEEB,,
+
+NW=A... NE=B,,,,,, N=CDE
+
+----------------------------------------------------
+Base 7 x 4 | gaps 10 | extend X
+
+7x4        13x4
+A.B,CCC    A.DEEFGGB,CCC
+AABBBC,    AADDEFFGBBBC,
+.AAB,C,    .AADEEFGGB,C,
+.A.B,C,    .A.DDEFFGB,C,
+
+NW=A.... NE=BC,,,,,, N=DEFG
+
+----------------------------------------------------
+Base 7 x 5 | gaps 11 | extend X
+
+7x5        13x5
+AACC,,D    AAEEFFGGCC,,D
+BAACCCD    BAAEEFFGGCCCD
+BBAACDD    BBAAEEFFGGCDD
+.B,,,D,    .BHHHIII,,,D,
+.BB.,D,    .BB.HHHIII,D,
+
+NW=AB... NE=CD,,,,,,,, N=EFGHI
+
+----------------------------------------------------
+Base 7 x 6 | gaps 12 | extend X
+
+7x6        13x6
+A.C,DDD    A.FGGHIIC,DDD
+AACCCD,    AAFFGHHICCCD,
+BAACED,    BAAFGGHIICED,
+BBACED,    BBAFFGHHICED,
+.B,EEE,    .BJJJKKK,EEE,
+.BB.E,,    .BB.JJJKKKE,,
+
+NW=AB.... NE=CDE,,,,,,,, N=FGHIJK
+
+----------------------------------------------------
+Base 8 x 8 | gaps 10 | extend X and Y
+
+8x8         14x8
+.AABBC,,    .AABBKKLJJJC,,
+.ABBCCCC    .ABBKKLLLJCCCC
+AADBGGC,    AADBOKPLQJGGC,
+ADDBGII,    ADDBOKPLQJGII,
+DDEEGHI*    DDEEOPPQQQGHI*
+DEEGGHII    DEEOOOPPQGGHII
+EEFFFHHI    EEFFFMMMNNNHHI
+FFF*HH**    FFFMMMNNN*HH**
+
+8x14        14x14
+.AABBC,,    .AABBKKLJJJC,,
+.ABBCCCC    .ABBKKLLLJCCCC
+AASBVWC,    AASBbKcLZJVWC,
+ASSBVWW,    ASSBbKcLZJVWW,
+SSTVVXWW    SSTbbccZZVVXWW
+STTVUXXW    STTbacdZeVUXXW
+TTRVUYXX    TTRbacdZeVUYXX
+TRRUUYYX    TRRaaddeeUUYYX
+RRDUGGYY    RRDaOdPeQUGGYY
+RDDUGIIY    RDDaOdPeQUGIIY
+DDEEGHI*    DDEEOPPQQQGHI*
+DEEGGHII    DEEOOOPPQGGHII
+EEFFFHHI    EEFFFMMMNNNHHI
+FFF*HH**    FFFMMMNNN*HH**
+
+NW=AB.. NE=C,,,, SW=DEF SE=GHI**** N=JKL S=MNOPQ W=RST E=UVWXY M=Zabcde
+
+----------------------------------------------------
+Base 9 x 7 | gaps 9 | extend X and Y
+
+9x7          15x7
+AAACCC,,,    AAAKKKJJJCCC,,,
+B.AAACCC,    B.AAAKKKJJJCCC,
+BBBBFFF,G    BBBBMMMLLLFFF,G
+BDFFFGGGG    BDMMMLLLFFFGGGG
++DDEEHHGI    +DDEEPPNNOOHHGI
+DDEEHHIII    DDEEPPNNOOHHIII
+DEEHHII**    DEEPPNNOOHHII**
+
+9x13         15x13
+AAACCC,,,    AAAKKKJJJCCC,,,
+B.AAACCC,    B.AAAKKKJJJCCC,
+BBBBWWW,T    BBBBbbbaaaWWW,T
+BRWWWTTTT    BRbbbaaaWWWTTTT
+RRRRXXXUT    RRRRcccdddXXXUT
+RSXXXUUUU    RScccdddXXXUUUU
+SSSSYYYVU    SSSSZZZeeeYYYVU
+QSYYYVVVV    QSZZZeeeYYYVVVV
+QQQQFFFVG    QQQQMMMLLLFFFVG
+QDFFFGGGG    QDMMMLLLFFFGGGG
++DDEEHHGI    +DDEEPPNNOOHHGI
+DDEEHHIII    DDEEPPNNOOHHIII
+DEEHHII**    DEEPPNNOOHHII**
+
+NW=AB. NE=C,,,,, SW=DE+ SE=FGHI** N=JK S=LMNOP W=QRS E=TUVWXY M=Zabcde
+
+----------------------------------------------------
+Base 9 x 8 | gaps 6 | extend X and Y
+
+9x8          15x8
+..AACCDDE    ..AAMMNNLLCCDDE
+AAACCDDEE    AAAMMNNLLCCDDEE
+ABCCDDEE,    ABMMNNLLCCDDEE,
+BBBBHHHEI    BBBBPPPOOOHHHEI
+BFHHHIIII    BFPPPOOOHHHIIII
++FFGGJJIK    +FFGGSSQQRRJJIK
+FFGGJJKKK    FFGGSSQQRRJJKKK
+FGGJJKK**    FGGSSQQRRJJKK**
+
+9x14         15x14
+..AACCDDE    ..AAMMNNLLCCDDE
+AAACCDDEE    AAAMMNNLLCCDDEE
+ABCCDDEE,    ABMMNNLLCCDDEE,
+BBBBZZZEW    BBBBeeedddZZZEW
+BUZZZWWWW    BUeeedddZZZWWWW
+UUUUaaaXW    UUUUfffgggaaaXW
+UVaaaXXXX    UVfffgggaaaXXXX
+VVVVbbbYX    VVVVccchhhbbbYX
+TVbbbYYYY    TVccchhhbbbYYYY
+TTTTHHHYI    TTTTPPPOOOHHHYI
+TFHHHIIII    TFPPPOOOHHHIIII
++FFGGJJIK    +FFGGSSQQRRJJIK
+FFGGJJKKK    FFGGSSQQRRJJKKK
+FGGJJKK**    FGGSSQQRRJJKK**
+
+NW=AB.. NE=CDE, SW=FG+ SE=HIJK** N=LMN S=OPQRS W=TUV E=WXYZab M=cdefgh
+
+----------------------------------------------------
+Base 9 x 9 | gaps 9 | extend X and Y
+
+9x9          15x9
+.AABB,CCD    .AABBNNOMMM,CCD
+.ABBCCCDD    .ABBNNOOOMCCCDD
+AAEBJJCDL    AAEBSNTOUMJJCDL
+AEEB*JDDL    AEEBSNTOUM*JDDL
+EEFHHJJLL    EEFSSTTUUHHJJLL
+EFFIHHJL*    EFFSPTQURIHHJL*
+FFGIIHHLK    FFGSPTQURIIHHLK
+FGGGIIKKK    FGGGPQQRRRIIKKK
+GG+*IKK**    GG+PPPQQR*IKK**
+
+9x15         15x15
+.AABB,CCD    .AABBNNOMMM,CCD
+.ABBCCCDD    .ABBNNOOOMCCCDD
+AAWBZaCDd    AAWBgNhOeMZaCDd
+AWWBZaDDd    AWWBgNhOeMZaDDd
+WWXZZaadd    WWXgghheeZZaadd
+WXXZYbadc    WXXgfhiejZYbadc
+XXVZYbadc    XXVgfhiejZYbadc
+XVVYYbbcc    XVVffiijjYYbbcc
+VVEYJJbcL    VVEfSiTjUYJJbcL
+VEEY*JbcL    VEEfSiTjUY*JbcL
+EEFHHJJLL    EEFSSTTUUHHJJLL
+EFFIHHJL*    EFFSPTQURIHHJL*
+FFGIIHHLK    FFGSPTQURIIHHLK
+FGGGIIKKK    FGGGPQQRRRIIKKK
+GG+*IKK**    GG+PPPQQR*IKK**
+
+NW=AB.. NE=CD, SW=EFG+ SE=HIJKL***** N=MNO S=PQRSTU W=VWX E=YZabcd M=efghij
+
+----------------------------------------------------
+Base 10 x 7 | gaps 10 | extend X and Y
+
+10x7          16x7
+A..BBB,DDD    A..BBBLLLKKK,DDD
+AAAACBBBD,    AAAACBBBLLLKKKD,
+AECCCC,HDI    AECCCCNNNMMM,HDI
+.ECFHHHHDI    .ECFNNNMMMHHHHDI
+EEFFGGHJII    EEFFGGPPQQOOHJII
+EFFGGJJJI*    EFFGGPPQQOOJJJI*
+EFGGJJ**I*    EFGGPPQQOOJJ**I*
+
+10x13         16x13
+A..BBB,DDD    A..BBBLLLKKK,DDD
+AAAACBBBD,    AAAACBBBLLLKKKD,
+ASCCCC,YDW    ASCCCCdddccc,YDW
+.SCUYYYYDW    .SCUdddcccYYYYDW
+SSUUUUZYWW    SSUUUUeeefffZYWW
+SRUVZZZZWX    SRUVeeefffZZZZWX
+SRVVVVaZWX    SRVVVVbbbgggaZWX
+RRTVaaaaXX    RRTVbbbgggaaaaXX
+RETTTTaHXI    RETTTTNNNMMMaHXI
+RETFHHHHXI    RETFNNNMMMHHHHXI
+EEFFGGHJII    EEFFGGPPQQOOHJII
+EFFGGJJJI*    EFFGGPPQQOOJJJI*
+EFGGJJ**I*    EFGGPPQQOOJJ**I*
+
+NW=ABC... NE=D,,, SW=EFG SE=HIJ**** N=KL S=MNOPQ W=RSTUV E=WXYZa M=bcdefg
+
+----------------------------------------------------
+Base 10 x 9 | gaps 6 | extend X and Y
+
+10x9          16x9
+AA.CCDDDE,    AA.CCOOOPPQDDDE,
+BAAACCDEE,    BAAACCOPPQQQDEE,
+BBAICKDMEE    BBAICUOVPWQKDMEE
+FBBICKDMME    FBBICUOVPWQKDMME
+FFBIIKKNMM    FFBIIUUVVWWKKNMM
+GFFHIJKNNM    GFFHIJUSVTWRKNNM
+GGFHIJKLNN    GGFHIJUSVTWRKLNN
++GGHHJLLLN    +GGHHJSSTTTRLLLN
++GHHJJJ*LL    +GHHJJJSSTRRR*LL
+
+10x15         16x15
+AA.CCDDDE,    AA.CCOOOPPQDDDE,
+BAAACCDEE,    BAAACCOPPQQQDEE,
+BBAaCcDeEE    BBAaChOiPjQcDeEE
+YBBaCcDeeE    YBBaChOiPjQcDeeE
+YYBaaccfee    YYBaahhiijjccfee
+ZYYbadcffe    ZYYbamhlikjdcffe
+ZZYbadcgff    ZZYbamhlikjdcgff
+XZZbbddggf    XZZbbmmllkkddggf
+XXZIbKdMgg    XXZIbUmVlWkKdMgg
+FXXIbKdMMg    FXXIbUmVlWkKdMMg
+FFXIIKKNMM    FFXIIUUVVWWKKNMM
+GFFHIJKNNM    GFFHIJUSVTWRKNNM
+GGFHIJKLNN    GGFHIJUSVTWRKLNN
++GGHHJLLLN    +GGHHJSSTTTRLLLN
++GHHJJJ*LL    +GHHJJJSSTRRR*LL
+
+NW=ABC. NE=DE,, SW=FGHIJ++ SE=KLMN* N=OPQ S=RSTUVW W=XYZab E=cdefg M=hijklm
+
+----------------------------------------------------
+Base 10 x 10 | gaps 10 | extend X and Y
+
+10x10         16x10
+AADDDFFF,,    AADDDQQQPPPFFF,,
+.AAADDDFFF    .AAADDDQQQPPPFFF
+BBAEEE,GGH    BBAEEESSTRRR,GGH
+CBBBEGGGHH    CBBBESSTTTRGGGHH
+CCCBEGLHHN    CCCBEWSXTYRGLHHN
+IICCELLHNN    IICCEWSXTYRLLHNN
++III+LMNNO    +III+WXXYYYLMNNO
++IJJLLMNOO    +IJJWWWXXYLLMNOO
+JJJKKKMMO*    JJJKKKUUUVVVMMO*
+JKKK*MMOO*    JKKKUUUVVV*MMOO*
+
+10x16         16x16
+AADDDFFF,,    AADDDQQQPPPFFF,,
+.AAADDDFFF    .AAADDDQQQPPPFFF
+BBAEEE,GGH    BBAEEESSTRRR,GGH
+CBBBEGGGHH    CBBBESSTTTRGGGHH
+CCCBEGeHHh    CCCBElSmTjRGeHHh
+aaCCEeeHhh    aaCCElSmTjReeHhh
+baaaeefhhi    baaallmmjjeefhhi
+bbbaeffhii    bbbalkmnjoeffhii
+ccbbffdiig    ccbblkmnjoffdiig
+Zcccfddigg    Zccckknnoofddigg
+ZZZcddLggN    ZZZckWnXoYddLggN
+IIZZdLLgNN    IIZZkWnXoYdLLgNN
++III+LMNNO    +III+WXXYYYLMNNO
++IJJLLMNOO    +IJJWWWXXYLLMNOO
+JJJKKKMMO*    JJJKKKUUUVVVMMO*
+JKKK*MMOO*    JKKKUUUVVV*MMOO*
+
+NW=ABCDE. NE=FGH,,, SW=IJK+++ SE=LMNO*** N=PQRST S=UVWXY W=Zabc E=defghi M=jklmno
+
+----------------------------------------------------
+Base 11 x 7 | gaps 11 | extend X and Y
+
+11x7           17x7
+A.BBBDDD,,,    A.BBBMMMLLLDDD,,,
+AAACBBBDDD,    AAACBBBMMMLLLDDD,
+EACCCCHHH,I    EACCCCOOONNNHHH,I
+EACFHHHIIII    EACFOOONNNHHHIIII
+EE+FFGGJJIK    EE+FFGGRRPPQQJJIK
++EFFGGJJKKK    +EFFGGRRPPQQJJKKK
++EFGGJJKK**    +EFGGRRPPQQJJKK**
+
+11x13          17x13
+A.BBBDDD,,,    A.BBBMMMLLLDDD,,,
+AAACBBBDDD,    AAACBBBMMMLLLDDD,
+SACCCCaaa,X    SACCCCfffeeeaaa,X
+SACVaaaXXXX    SACVfffeeeaaaXXXX
+SSVVVVbbbYX    SSVVVVggghhhbbbYX
+TSVWbbbYYYY    TSVWggghhhbbbYYYY
+TSWWWWcccZY    TSWWWWdddiiicccZY
+TTUWcccZZZZ    TTUWdddiiicccZZZZ
+ETUUUUHHHZI    ETUUUUOOONNNHHHZI
+ETUFHHHIIII    ETUFOOONNNHHHIIII
+EE+FFGGJJIK    EE+FFGGRRPPQQJJIK
++EFFGGJJKKK    +EFFGGRRPPQQJJKKK
++EFGGJJKK**    +EFGGRRPPQQJJKK**
+
+NW=ABC. NE=D,,,,, SW=EFG+++ SE=HIJK** N=LM S=NOPQR W=STUVW E=XYZabc M=defghi
+
+----------------------------------------------------
+Base 11 x 8 | gaps 10 | extend X and Y
+
+11x8           17x8
+ABCCDEE,FFF    ABCCDOOPPNNEE,FFF
+ABBCDDEEEF,    ABBCDDOOPPNNEEEF,
+AABCCDDE,F,    AABCCDDOOPPNNE,F,
+GABBCDJJJFK    GABBCDRRRQQQJJJFK
+GA.HJJJKKKK    GA.HRRRQQQJJJKKKK
+GG+HHIILLKM    GG+HHIIUUSSTTLLKM
++GHHIILLMMM    +GHHIIUUSSTTLLMMM
++GHIILLMM**    +GHIIUUSSTTLLMM**
+
+11x14          17x14
+ABCCDEE,FFF    ABCCDOOPPNNEE,FFF
+ABBCDDEEEF,    ABBCDDOOPPNNEEEF,
+AABCCDDE,F,    AABCCDDOOPPNNE,F,
+VABBCDdddFa    VABBCDiiihhhdddFa
+VA.Ydddaaaa    VA.Yiiihhhdddaaaa
+VVYYYYeeeba    VVYYYYjjjkkkeeeba
+WVYZeeebbbb    WVYZjjjkkkeeebbbb
+WVZZZZfffcb    WVZZZZggglllfffcb
+WWXZfffcccc    WWXZggglllfffcccc
+GWXXXXJJJcK    GWXXXXRRRQQQJJJcK
+GWXHJJJKKKK    GWXHRRRQQQJJJKKKK
+GG+HHIILLKM    GG+HHIIUUSSTTLLKM
++GHHIILLMMM    +GHHIIUUSSTTLLMMM
++GHIILLMM**    +GHIIUUSSTTLLMM**
+
+NW=ABCD. NE=EF,,,, SW=GHI+++ SE=JKLM** N=NOP S=QRSTU W=VWXYZ E=abcdef M=ghijkl
+
+----------------------------------------------------
+Base 11 x 9 | gaps 9 | extend X and Y
+
+11x9           17x9
+AAA.BBEEFFG    AAA.BBQQRRPPEEFFG
+.ABBBEEFFGG    .ABBBQQRRPPEEFFGG
+CABDEEFFGG,    CABDQQRRPPEEFFGG,
+CADDDDKKLGM    CADDDDTTTSSSKKLGM
+CCDHKKKLLMM    CCDHTTTSSSKKKLLMM
++CHHHKLLMMN    +CHHHVVVUUUKLLMMN
++CIIHH+LMNN    +CIIHH+VVVUUULMNN
+IIIJJJOOON*    IIIJJJXXXWWWOOON*
+IJJJOOO*NN*    IJJJXXXWWWOOO*NN*
+
+11x15          17x15
+AAA.BBEEFFG    AAA.BBQQRRPPEEFFG
+.ABBBEEFFGG    .ABBBQQRRPPEEFFGG
+CABDEEFFGG,    CABDQQRRPPEEFFGG,
+CADDDDgggGd    CADDDDlllkkkgggGd
+CCDbgggdddd    CCDblllkkkgggdddd
+ZCbbbbhhhed    ZCbbbbmmmnnnhhhed
+ZCbchhheeee    ZCbcmmmnnnhhheeee
+ZZcccciiife    ZZccccjjjoooiiife
+YZaciiiffff    YZacjjjoooiiiffff
+YZaaaaKKLfM    YZaaaaTTTSSSKKLfM
+YYaHKKKLLMM    YYaHTTTSSSKKKLLMM
++YHHHKLLMMN    +YHHHVVVUUUKLLMMN
++YIIHH+LMNN    +YIIHH+VVVUUULMNN
+IIIJJJOOON*    IIIJJJXXXWWWOOON*
+IJJJOOO*NN*    IJJJXXXWWWOOO*NN*
+
+NW=ABCD.. NE=EFG, SW=HIJ+++ SE=KLMNO*** N=PQR S=STUVWX W=YZabc E=defghi M=jklmno
+
+----------------------------------------------------
+Base 12 x 7 | gaps 12 | extend X and Y
+
+12x7            18x7
+A.BBCCEEE,,,    A.BBCCNNNMMMEEE,,,
+AAABBCCCEEE,    AAABBCCCNNNMMMEEE,
+DDAABBC+II,*    DDAABBC+PPPOOOII,*
+FDDDGHJJJIII    FDDDGHPPPOOOJJJIII
+FFDGGHHKJJJI    FFDGGHHRRSSQQKJJJI
++FFGHHKKKLLL    +FFGHHRRSSQQKKKLLL
++FGGHKKLLL**    +FGGHRRSSQQKKLLL**
+
+12x13           18x13
+A.BBCCEEE,,,    A.BBCCNNNMMMEEE,,,
+AAABBCCCEEE,    AAABBCCCNNNMMMEEE,
+DDAABBCccc,Z    DDAABBChhhgggccc,Z
+UDDDXcccZZZZ    UDDDXhhhgggcccZZZZ
+UUDXXXXdddaZ    UUDXXXXiiijjjdddaZ
+VUUXYdddaaaa    VUUXYiiijjjdddaaaa
+VVUYYYYeeeba    VVUYYYYfffkkkeeeba
+TVVWYeeebbbb    TVVWYfffkkkeeebbbb
+TTVWWWW+IIb*    TTVWWWW+PPPOOOIIb*
+FTTWGHJJJIII    FTTWGHPPPOOOJJJIII
+FFTGGHHKJJJI    FFTGGHHRRSSQQKJJJI
++FFGHHKKKLLL    +FFGHHRRSSQQKKKLLL
++FGGHKKLLL**    +FGGHRRSSQQKKLLL**
+
+NW=ABCD. NE=E,,,,, SW=FGH+++ SE=IJKL*** N=MN S=OPQRS W=TUVWXY E=Zabcde M=fghijk
+
+----------------------------------------------------
+Base 12 x 8 | gaps 12 | extend X and Y
+
+12x8            18x8
+ABCCDDEE,FFF    ABCCDDPPQQOOEE,FFF
+ABBCCDDEEEF,    ABBCCDDPPQQOOEEEF,
+AABBCCDDE,F,    AABBCCDDPPQQOOE,F,
+.AB.+GGGKKF*    .AB.+GGGSSSRRRKKF*
++AHGGGLLLKKK    +AHGGGSSSRRRLLLKKK
++HHIIJJMLLLK    +HHIIJJUUVVTTMLLLK
+HHIIJJMMMNNN    HHIIJJUUVVTTMMMNNN
+HIIJJMMNNN**    HIIJJUUVVTTMMNNN**
+
+12x14           18x14
+ABCCDDEE,FFF    ABCCDDPPQQOOEE,FFF
+ABBCCDDEEEF,    ABBCCDDPPQQOOEEEF,
+AABBCCDDE,F,    AABBCCDDPPQQOOE,F,
+.AB.ZZZfffFc    .AB.ZZZkkkjjjfffFc
+XAZZZfffcccc    XAZZZkkkjjjfffcccc
+XXXXaaagggdc    XXXXaaalllmmmgggdc
+XYaaagggdddd    XYaaalllmmmgggdddd
+YYYYbbbhhhed    YYYYbbbiiinnnhhhed
+WYbbbhhheeee    WYbbbiiinnnhhheeee
+WWWW+GGGKKe*    WWWW+GGGSSSRRRKKe*
++WHGGGLLLKKK    +WHGGGSSSRRRLLLKKK
++HHIIJJMLLLK    +HHIIJJUUVVTTMLLLK
+HHIIJJMMMNNN    HHIIJJUUVVTTMMMNNN
+HIIJJMMNNN**    HIIJJUUVVTTMMNNN**
+
+NW=ABCD.. NE=EF,,,, SW=GHIJ+++ SE=KLMN*** N=OPQ S=RSTUV W=WXYZab E=cdefgh M=ijklmn
+
+----------------------------------------------------
+Base 12 x 9 | gaps 12 | extend X and Y
+
+12x9            18x9
+A.BBCCEE,FFF    A.BBCCRRSSQQEE,FFF
+AAABBCCEEEF,    AAABBCCRRSSQQEEEF,
+D.AABBCCE,F,    D.AABBCCRRSSQQE,F,
+DDDDGG+LLMFN    DDDDGG+UUUTTTLLMFN
+DHGGGLLLMMNN    DHGGGUUUTTTLLLMMNN
++HGIIILMMNNO    +HGIIIWWWVVVLMMNNO
+HH+JJIIIMNOO    HH+JJIIIWWWVVVMNOO
+HJJJKKKPPPO*    HJJJKKKYYYXXXPPPO*
+HJKKKPPP*OO*    HJKKKYYYXXXPPP*OO*
+
+12x15           18x15
+A.BBCCEE,FFF    A.BBCCRRSSQQEE,FFF
+AAABBCCEEEF,    AAABBCCRRSSQQEEEF,
+D.AABBCCE,F,    D.AABBCCRRSSQQE,F,
+DDDDccciiiFf    DDDDcccnnnmmmiiiFf
+Daccciiiffff    Dacccnnnmmmiiiffff
+aaaadddjjjgf    aaaadddooopppjjjgf
+abdddjjjgggg    abdddooopppjjjgggg
+bbbbeeekkkhg    bbbbeeelllqqqkkkhg
+Zbeeekkkhhhh    Zbeeelllqqqkkkhhhh
+ZZZZGG+LLMhN    ZZZZGG+UUUTTTLLMhN
+ZHGGGLLLMMNN    ZHGGGUUUTTTLLLMMNN
++HGIIILMMNNO    +HGIIIWWWVVVLMMNNO
+HH+JJIIIMNOO    HH+JJIIIWWWVVVMNOO
+HJJJKKKPPPO*    HJJJKKKYYYXXXPPPO*
+HJKKKPPP*OO*    HJKKKYYYXXXPPP*OO*
+
+NW=ABCD.. NE=EF,,,, SW=GHIJK+++ SE=LMNOP*** N=QRS S=TUVWXY W=Zabcde E=fghijk M=lmnopq
+
+----------------------------------------------------
+Base 12 x 10 | gaps 12 | extend X and Y
+
+12x10           18x10
+A.BCCEFFF,,,    A.BCCSTTUVVEFFF,,,
+AABBCEEEFFFG    AABBCSSTUUVEEEFFFG
+.AABCCEHGGGG    .AABCCSTTUVVEHGGGG
+DA.BBCEHHHHG    DA.BBCSSTUUVEHHHHG
+DDDDIIINOOH*    DDDDIIIXXXWWWNOOH*
+DJIIIP*NNOOO    DJIIIXXXWWWP*NNOOO
++JKKLPPPNNOQ    +JKKLYYYZZZPPPNNOQ
+JJKLLLLPPNQQ    JJKLLLLYYYZZZPPNQQ
+JKKLMMMRRRQ*    JKKLMMMbbbaaaRRRQ*
+JKMMMRRR*QQ*    JKMMMbbbaaaRRR*QQ*
+
+12x16           18x16
+A.BCCEFFF,,,    A.BCCSTTUVVEFFF,,,
+AABBCEEEFFFG    AABBCSSTUUVEEEFFFG
+.AABCCEHGGGG    .AABCCSTTUVVEHGGGG
+DA.BBCEHHHHG    DA.BBCSSTUUVEHHHHG
+DDDDffflllHi    DDDDfffqqqppplllHi
+Ddfffllliiii    Ddfffqqqpppllliiii
+ddddgggmmmji    ddddgggrrrsssmmmji
+degggmmmjjjj    degggrrrsssmmmjjjj
+eeeehhhnnnkj    eeeehhhoootttnnnkj
+cehhhnnnkkkk    cehhhoootttnnnkkkk
+ccccIIINOOk*    ccccIIIXXXWWWNOOk*
+cJIIIP*NNOOO    cJIIIXXXWWWP*NNOOO
++JKKLPPPNNOQ    +JKKLYYYZZZPPPNNOQ
+JJKLLLLPPNQQ    JJKLLLLYYYZZZPPNQQ
+JKKLMMMRRRQ*    JKKLMMMbbbaaaRRRQ*
+JKMMMRRR*QQ*    JKMMMbbbaaaRRR*QQ*
+
+NW=ABCD... NE=EFGH,,, SW=IJKLM+ SE=NOPQR***** N=STUV S=WXYZab W=cdefgh E=ijklmn M=opqrst
+
+----------------------------------------------------
+Base 12 x 11 | gaps 12 | extend X and Y
+
+12x11           18x11
+ABBCCHHIII,,    ABBCCUUVVWWHHIII,,
+AABBCCHHHIII    AABBCCUUVVWWHHHIII
+DAABBCCHJJ,,    DAABBCCUUVVWWHJJ,,
+DDAEFFKKKJJJ    DDAEFFYYYXXXKKKJJJ
+GDDEEFFFKKKJ    GDDEEFFFYYYXXXKKKJ
+GGD.EEFQQQ,R    GGD.EEFaaaZZZQQQ,R
+LGGMEQQQRRRR    LGGMEaaaZZZQQQRRRR
+L+GMNNOSSSR*    L+GMNNOcccbbbSSSR*
+LLMMNOOOOSSS    LLMMNOOOOcccbbbSSS
++LMNNOPPPTTT    +LMNNOPPPdddeeeTTT
++LMNPPPTTT**    +LMNPPPdddeeeTTT**
+
+12x17           18x17
+ABBCCHHIII,,    ABBCCUUVVWWHHIII,,
+AABBCCHHHIII    AABBCCUUVVWWHHHIII
+DAABBCCHJJ,,    DAABBCCUUVVWWHJJ,,
+DDAEFFKKKJJJ    DDAEFFYYYXXXKKKJJJ
+GDDEEFFFKKKJ    GDDEEFFFYYYXXXKKKJ
+GGD.EEFooo,l    GGD.EEFtttsssooo,l
+gGGjEooollll    gGGjEtttsssooollll
+ggGjjjjpppml    ggGjjjjuuuvvvpppml
+hggjkpppmmmm    hggjkuuuvvvpppmmmm
+hhgkkkkqqqnm    hhgkkkkrrrwwwqqqnm
+fhhikqqqnnnn    fhhikrrrwwwqqqnnnn
+ffhiiiiQQQnR    ffhiiiiaaaZZZQQQnR
+LffMiQQQRRRR    LffMiaaaZZZQQQRRRR
+L+fMNNOSSSR*    L+fMNNOcccbbbSSSR*
+LLMMNOOOOSSS    LLMMNOOOOcccbbbSSS
++LMNNOPPPTTT    +LMNNOPPPdddeeeTTT
++LMNPPPTTT**    +LMNPPPdddeeeTTT**
+
+NW=ABCDEFG. NE=HIJK,,,,, SW=LMNOP+++ SE=QRST*** N=UVWXY S=Zabcde W=fghijk E=lmnopq M=rstuvw
+
+----------------------------------------------------
+Base 12 x 12 | gaps 12 | extend X and Y
+
+12x12           18x12
+AA.EEEGG,III    AA.EEEGGXXYWWW,III
+BAAAEGGIIIKK    BAAAEGGXXYYYWIIIKK
+BBBAEFGHH,KL    BBBAEFGZXaYbWHH,KL
+CCBBEFGHJKKL    CCBBEFGZXaYbWHJKKL
+DCCCFFHHJKLL    DCCCFFZZaabbHHJKLL
+DDDCFPHRJJLV    DDDCFPZfagbhHRJJLV
+MMDDFP,RRJLV    MMDDFPZfagbh,RRJLV
+NMMMPPRRSJVV    NMMMPPffgghhRRSJVV
+NMOOPQRSSSV*    NMOOPQfcgdheRSSSV*
+NN+OPQSSTTVU    NN+OPQfcgdheSSTTVU
++N+OOQQTTUUU    +N+OOQQcddeeeTTUUU
++N+OQQTTUU**    +N+OQQcccddeTTUU**
+
+12x18           18x18
+AA.EEEGG,III    AA.EEEGGXXYWWW,III
+BAAAEGGIIIKK    BAAAEGGXXYYYWIIIKK
+BBBAEFGHH,KL    BBBAEFGZXaYbWHH,KL
+CCBBEFGHJKKL    CCBBEFGZXaYbWHJKKL
+DCCCFFHHJKLL    DCCCFFZZaabbHHJKLL
+DDDCFnHpJJLt    DDDCFnZwaxbuHpJJLt
+jjDDFn,prJLt    jjDDFnZwaxbu,prJLt
+kjjjnnpprJtt    kjjjnnwwxxuupprJtt
+kkkjnmporrts    kkkjnmwvxyuzporrts
+llkknmpoqrts    llkknmwvxyuzpoqrts
+illlmmooqrss    illlmmvvyyzzooqrss
+iiilmPoRqqsV    iiilmPvfygzhoRqqsV
+MMiimPoRRqsV    MMiimPvfygzhoRRqsV
+NMMMPPRRSqVV    NMMMPPffgghhRRSqVV
+NMOOPQRSSSV*    NMOOPQfcgdheRSSSV*
+NN+OPQSSTTVU    NN+OPQfcgdheSSTTVU
++N+OOQQTTUUU    +N+OOQQcddeeeTTUUU
++N+OQQTTUU**    +N+OQQcccddeTTUU**
+
+NW=ABCDEFG. NE=HIJKL,,, SW=MNOPQ+++++ SE=RSTUV*** N=WXYZab S=cdefgh W=ijklmn E=opqrst M=uvwxyz

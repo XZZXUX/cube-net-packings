@@ -1,0 +1,2 @@
+states 38264 edges 81275 max arity 59
+PASS 28 generated files match byte for byte
